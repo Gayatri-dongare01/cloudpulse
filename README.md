@@ -110,8 +110,8 @@ frigga/
 
 ### 1. Clone and Install Dependencies
 ```bash
-git clone <your-public-repo-url>
-cd frigga
+git clone https://github.com/Gayatri-dongare01/cloudpulse.git
+cd cloudpulse
 npm run install:all
 ```
 
